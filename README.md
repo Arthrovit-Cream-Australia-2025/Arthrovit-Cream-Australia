@@ -1,6 +1,6 @@
 👉 𝐂𝐥𝐢𝐜𝐤𝐇𝐞𝐫𝐞𝐓𝐨:  [https://howdyscbd.com/order-arthrovit-cream-australia/](https://howdyscbd.com/order-arthrovit-cream-australia/)
 
-👉 Product Name:   [Arthrovit Cream Australia]([https://howdyscbd.com/order-arthrovit-cream-australia/](https://sites.google.com/view/arthrovit-cream-australia/)
+👉 Product Name:   [Arthrovit Cream Australia]([https://howdyscbd.com/order-arthrovit-cream-australia/](https://sites.google.com/view/arthrovit-cream-australia/))
 
 👉 Availability: Online 
 
